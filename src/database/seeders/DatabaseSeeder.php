@@ -16,6 +16,10 @@ class DatabaseSeeder extends Seeder
         $this->call([
             RoleSeeder::class,
             UserSeeder::class,
+            ProfileSeeder::class,
+            SkillSeeder::class,
+            ProjectSeeder::class,
+            ContactSeeder::class,
         ]);
     }
 }
