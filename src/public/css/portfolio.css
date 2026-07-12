@@ -1,15 +1,20 @@
 :root {
-    --bg: #f8fafc;
-    --surface: #ffffff;
-    --surface-soft: #eef2ff;
-    --text: #0f172a;
-    --muted: #64748b;
-    --primary: #2563eb;
-    --primary-dark: #1d4ed8;
-    --border: #e2e8f0;
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-soft: #334155;
+
+    --text: #f8fafc;
+    --muted: #cbd5e1;
+
+    --primary: #3b82f6;
+    --primary-dark: #2563eb;
+
+    --border: #334155;
+
     --danger: #dc2626;
     --success: #16a34a;
-    --shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+
+    --shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
     --radius: 22px;
 }
 
@@ -48,9 +53,9 @@ img {
     position: sticky;
     top: 0;
     z-index: 50;
-    background: rgba(255, 255, 255, 0.92);
+    background: #0f172a;
     backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid #334155;
 }
 
 .navbar {
@@ -78,7 +83,8 @@ img {
     padding: 10px 14px;
     border-radius: 999px;
     font-size: 14px;
-    color: var(--muted);
+    color: #ffffff;
+    font-weight: 600;
     transition: 0.2s ease;
 }
 
@@ -234,7 +240,7 @@ img {
 }
 
 .section-soft {
-    background: #ffffff;
+    background: #0f172a;
 }
 
 .section-heading {
@@ -385,8 +391,8 @@ img {
 
 .page-hero {
     padding: 72px 0;
-    background: #ffffff;
-    border-bottom: 1px solid var(--border);
+    background: #0f172a;
+    border-bottom: 1px solid #334155;
 }
 
 .tech-list {

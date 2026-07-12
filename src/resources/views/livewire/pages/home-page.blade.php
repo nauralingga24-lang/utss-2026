@@ -56,13 +56,38 @@
                         class="profile-photo"
                     >
                 @else
-                    <div class="profile-placeholder">
-                        {{ strtoupper(substr($profile?->name ?? 'L', 0, 1)) }}
-                    </div>
-                @endif
+            <div class="profile-photo-sketch">
+                 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                 <circle cx="100" cy="100" r="95" fill="#ffffff"/>
+
+              <!-- rambut -->
+                     <path d="
+                         M100 38
+                         C65 38 45 62 45 100
+                         C45 145 60 180 85 190
+                         L115 190
+                         C140 180 155 145 155 100
+                         C155 62 135 38 100 38
+                         Z
+                         " fill="#111827"/>
+
+              <!-- wajah -->
+                     <ellipse cx="100" cy="105" rx="32" ry="40" fill="#f8fafc"/>
+
+              <!-- poni -->
+                     <path d="
+                         M70 78
+                         C80 55 120 55 130 78
+                         C120 70 110 66 100 66
+                         C90 66 80 70 70 78
+                         Z
+                         " fill="#111827"/>
+                 </svg>
+            </div>
+        @endif
 
                 <h3>{{ $profile?->name ?? 'Lingga Naura Rediana' }}</h3>
-                <p>{{ $profile?->location ?? 'Wallet' }}</p>
+                <p>{{ $profile?->location ?? 'Walet' }}</p>
             </div>
         </div>
     </section>
